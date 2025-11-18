@@ -223,6 +223,10 @@ We are grateful to the authors of existing related projects for their ideas and 
 - [@insin](https://github.com/insin)
 - [@mxstbr](https://github.com/mxstbr)
 
+## A Little Humor
+
+Why do React developers always seem so calm? Because they know how to handle their state!
+
 ## License
 
 Create React App is open source software [licensed as MIT](https://github.com/facebook/create-react-app/blob/main/LICENSE). The Create React App logo is licensed under a [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/).
