@@ -10,6 +10,12 @@
 
 <img alt="Logo" align="right" src="https://create-react-app.dev/img/logo.svg" width="20%" />
 
+```
+Components take shape
+No config, just pure React
+Code flows to the screen
+```
+
 Create React apps with no build configuration.
 
 - [Creating an App](#creating-an-app) – How to create a new app.
